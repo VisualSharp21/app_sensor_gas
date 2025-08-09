@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091548871829",
+    "project_id": "appgas-20f45",
+    "storage_bucket": "appgas-20f45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091548871829:android:adc00dbab2d99a9d4a2f9c",
+        "android_client_info": {
+          "package_name": "Sensor.de.Gas.de.Cozinha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwNeAqSe1xY0Qj03v8AJYeqcFdrPKvaZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
